@@ -1,0 +1,16 @@
+{
+    "versao":  "1.1.0",
+    "titulo":  "Instalador SIP 7.5 1.1.0",
+    "arquivo":  "Instalar_SIP_7_5.exe",
+    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.0/Instalar_SIP_7_5.exe",
+    "sha256":  "d0a09448711b4d93e0bb73e06e6d4c2064f414cd79d98d048bd023c30ef2bd48",
+    "tamanho":  8077968,
+    "data":  "2026-12-17",
+    "descricao":  [
+                      "Visual novo, com as etapas sempre visíveis",
+                      "O instalador se atualiza sozinho pelo GitHub",
+                      "A conexão com o banco é testada antes de instalar",
+                      "Não para mais quando o Windows tem um reinício pendente e o IIS já funciona",
+                      "Firebird 5 funciona mesmo se o atualizador recusar o SYSDBA"
+                  ]
+}
