@@ -1,12 +1,13 @@
 {
-    "versao":  "1.1.3",
-    "titulo":  "Instalador SIP 7.5 1.1.3",
+    "versao":  "1.1.4",
+    "titulo":  "Instalador SIP 7.5 1.1.4",
     "arquivo":  "Instalar_SIP_7_5.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.3/Instalar_SIP_7_5.exe",
-    "sha256":  "3ce1dac210159d35fbb8656e8297955e1dc675b32b6952cfc49ec5716f6eb040",
-    "tamanho":  8078944,
+    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.4/Instalar_SIP_7_5.exe",
+    "sha256":  "fe5733438b48405e05bf53c11252eb68528f7fafbd902c5bfe866b7b8fc0d0c5",
+    "tamanho":  8078982,
     "data":  "2026-12-18",
     "descricao":  [
+                      "A conferência final funciona em servidores com PowerShell antigo (Windows Server 2012)",
                       "A instalação não para mais na etapa do banco em servidores com o PATH do Windows incompleto"
                   ]
 }
