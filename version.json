@@ -1,16 +1,14 @@
 {
-    "versao":  "1.1.0",
-    "titulo":  "Instalador SIP 7.5 1.1.0",
+    "versao":  "1.1.1",
+    "titulo":  "Instalador SIP 7.5 1.1.1",
     "arquivo":  "Instalar_SIP_7_5.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.0/Instalar_SIP_7_5.exe",
-    "sha256":  "d0a09448711b4d93e0bb73e06e6d4c2064f414cd79d98d048bd023c30ef2bd48",
-    "tamanho":  8077968,
-    "data":  "2026-12-17",
+    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.1/Instalar_SIP_7_5.exe",
+    "sha256":  "267940486798cd11ad1bcb8a3b2c36951391477694be3a3451e7904c99bb9cfd",
+    "tamanho":  8078387,
+    "data":  "2026-12-18",
     "descricao":  [
-                      "Visual novo, com as etapas sempre visíveis",
-                      "O instalador se atualiza sozinho pelo GitHub",
-                      "A conexão com o banco é testada antes de instalar",
-                      "Não para mais quando o Windows tem um reinício pendente e o IIS já funciona",
-                      "Firebird 5 funciona mesmo se o atualizador recusar o SYSDBA"
+                      "O atualizador da Fiorilli já abre com o servidor, a porta, o banco e o site informados",
+                      "Se o atualizador parar no meio, a janela aparece com os seus dados preenchidos",
+                      "Nome de site que o atualizador da Fiorilli não aceita é avisado antes de instalar"
                   ]
 }
