@@ -1,14 +1,13 @@
 {
-    "versao":  "1.1.1",
-    "titulo":  "Instalador SIP 7.5 1.1.1",
+    "versao":  "1.1.2",
+    "titulo":  "Instalador SIP 7.5 1.1.2",
     "arquivo":  "Instalar_SIP_7_5.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.1/Instalar_SIP_7_5.exe",
-    "sha256":  "267940486798cd11ad1bcb8a3b2c36951391477694be3a3451e7904c99bb9cfd",
-    "tamanho":  8078387,
+    "download":  "https://github.com/ifsales/InstaladorSIP75-Updates/releases/download/v1.1.2/Instalar_SIP_7_5.exe",
+    "sha256":  "22c02d6f1f3d973530cd0fc8aef9eb4509df709869bd21da3c89763c25b57bba",
+    "tamanho":  8078935,
     "data":  "2026-12-18",
     "descricao":  [
-                      "O atualizador da Fiorilli já abre com o servidor, a porta, o banco e o site informados",
-                      "Se o atualizador parar no meio, a janela aparece com os seus dados preenchidos",
-                      "Nome de site que o atualizador da Fiorilli não aceita é avisado antes de instalar"
+                      "A instalação não fica mais parada em \"Ativando POOL\": a etapa do banco segue sozinha",
+                      "Se o atualizador da Fiorilli ficar com a tela vazia, a instalação avisa em 8 minutos em vez de esperar 90"
                   ]
 }
